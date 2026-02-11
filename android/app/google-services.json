@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "394874053700",
+    "project_id": "word-up-23092",
+    "storage_bucket": "word-up-23092.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394874053700:android:b445dcd9505cd343d4c811",
+        "android_client_info": {
+          "package_name": "com.earendel.wordup"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "394874053700-cic961acts896kg5na51n37pt4asrfqq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.earendel.wordup",
+            "certificate_hash": "e3a4a47a66e12b480ad272abd38ce07d2a6fdcd0"
+          }
+        },
+        {
+          "client_id": "394874053700-aglb56fs7tdf2tsek1tj0mgdqcc8gdnr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxpZa0h_u7y4IDc3hFcaquZm1WHxukBxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "394874053700-aglb56fs7tdf2tsek1tj0mgdqcc8gdnr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "394874053700-4vb8k50vj8e91r7lkkaqbogr6t5ebk3v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.earendel.wordup"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
